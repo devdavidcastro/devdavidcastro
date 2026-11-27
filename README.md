@@ -6,7 +6,7 @@
 
 *Learning by building, improving through every challenge.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-devdavidcastro-181717?style=for-the-badge&logo=github)](https://github.com/devdavidcastro)
+
 
 </div>
 
@@ -50,15 +50,7 @@ Currently developing my skills in C and Python through practical projects.
 
 <div align="center">
 
-## Featured Projects
 
-[![Galaxy Defenders](https://img.shields.io/badge/Galaxy_Defenders-Python%20%7C%20Pygame-1677B8?style=for-the-badge)](https://github.com/devdavidcastro/galaxy_defenders)
-
-[![Libft](https://img.shields.io/badge/Libft-C-555555?style=for-the-badge)](https://github.com/devdavidcastro/libft_2)
-
-[![Piscine Reloaded](https://img.shields.io/badge/Piscine_Reloaded-C%20%7C%20Shell-555555?style=for-the-badge)](https://github.com/devdavidcastro/piscine_reloaded)
-
----
 
 *Always learning. Always building.*
 
