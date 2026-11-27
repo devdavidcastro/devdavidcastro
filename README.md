@@ -48,10 +48,3 @@ Currently developing my skills in C and Python through practical projects.
 
 ---
 
-<div align="center">
-
-
-
-*Always learning. Always building.*
-
-</div>
