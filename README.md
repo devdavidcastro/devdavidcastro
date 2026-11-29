@@ -40,7 +40,7 @@ Currently developing my skills in C and Python through practical projects.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-**Currently exploring:** Pygame and software development.
+**Currently exploring:** C, C++, Python and software development.
 
 </td>
 </tr>
